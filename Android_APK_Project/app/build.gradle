@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.sribhrigujatak.royal'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.sribhrigujatak.royal"
+        minSdk 24
+        targetSdk 34
+        versionCode 115
+        versionName "11.0 Royal Edition"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
